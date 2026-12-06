@@ -8,7 +8,7 @@ require (
 	github.com/fluxcd/helm-controller/api v1.7.2
 	github.com/fluxcd/pkg/apis/meta v1.40.0
 	github.com/fluxcd/source-controller/api v1.10.2
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/openmcp-operator/api v1.4.5
