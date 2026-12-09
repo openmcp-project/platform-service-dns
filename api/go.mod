@@ -6,7 +6,7 @@ require (
 	github.com/fluxcd/helm-controller/api v1.7.2
 	github.com/fluxcd/source-controller/api v1.10.2
 	github.com/openmcp-project/controller-utils v0.35.0
-	github.com/openmcp-project/openmcp-operator/api v1.4.5
+	github.com/openmcp-project/openmcp-operator/api v1.4.6
 	k8s.io/apiextensions-apiserver v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
