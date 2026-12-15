@@ -3,8 +3,8 @@ module github.com/openmcp-project/platform-service-dns/api
 go 1.27.3
 
 require (
-	github.com/fluxcd/helm-controller/api v1.7.2
-	github.com/fluxcd/source-controller/api v1.10.2
+	github.com/fluxcd/helm-controller/api v1.7.3
+	github.com/fluxcd/source-controller/api v1.10.3
 	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/openmcp-operator/api v1.4.6
 	k8s.io/apiextensions-apiserver v0.37.3
